@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Herin Patel</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="index.html">Herin Patel</a>
+        <button id="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+        <ul id="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html" class=active aria-current=page>Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="theme-btn" aria-label="Toggle dark mode">◐</button>
+      </nav>
+    </header>
+    <main>
+      <h1>My skills</h1>
+      <p>Select a skill to replay its progress bar.</p>
+      <div class="skills">
+        <button class="skill" data-level="90"><span>HTML<b>90%</b></span><span class="track"><span class="fill"></span></span>
+        </button>
+        <button class="skill" data-level="80"><span>CSS<b>80%</b></span><span class="track"><span class="fill"></span></span>
+        </button>
+        <button class="skill" data-level="70"><span>JavaScript<b>70%</b></span><span class="track"><span class="fill"></span></span>
+        </button>
+        <button class="skill" data-level="80"><span>Responsive design<b>80%</b></span><span class="track"><span class="fill"></span></span>
+        </button>
+        <button class="skill" data-level="60"><span>API integration<b>60%</b></span><span class="track"><span class="fill"></span></span>
+        </button>
+      </div>
+    </main>
+    <footer>© 2026 Herin Patel</footer>
+    <button id="top-btn" aria-label="Scroll to top">↑</button>
+    <script src="script.js">
+    </script>
+  </body>
+</html>

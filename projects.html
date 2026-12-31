@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Herin Patel</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="index.html">Herin Patel</a>
+        <button id="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+        <ul id="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html" class=active aria-current=page>Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="theme-btn" aria-label="Toggle dark mode">◐</button>
+      </nav>
+    </header>
+    <main>
+      <h1>Projects</h1>
+      <input id="search" type="search" placeholder="Search projects" aria-label="Search projects">
+      <div class="filters">
+        <button class="btn" data-filter="all">All</button>
+        <button class="btn outline" data-filter="app">Apps</button>
+        <button class="btn outline" data-filter="tool">Tools</button>
+        <button class="btn outline" data-filter="api">API</button>
+      </div>
+      <p id="empty" hidden>No projects match your search.</p>
+      <div class="grid">
+        <article class="card project" data-category="app">
+          <img src="images/todo.png" alt="To-Do List preview">
+          <h2>To-Do List</h2>
+          <p>Add, complete and delete tasks that stay saved after a refresh.</p>
+          <a class="btn" href="demos/todo/index.html">View project</a>
+        </article>
+        <article class="card project" data-category="tool">
+          <img src="images/calculator.png" alt="Calculator preview">
+          <h2>Calculator</h2>
+          <p>Basic arithmetic with correct operator order.</p>
+          <a class="btn" href="demos/calculator/index.html">View project</a>
+        </article>
+        <article class="card project" data-category="api">
+          <img src="images/weather.png" alt="Weather App preview">
+          <h2>Weather App</h2>
+          <p>Current weather for any city, using OpenWeatherMap.</p>
+          <a class="btn" href="demos/weather/index.html">View project</a>
+        </article>
+        <article class="card project" data-category="app">
+          <img src="images/auth.png" alt="Login and Signup preview">
+          <h2>Login and Signup</h2>
+          <p>Form validation with demo accounts in LocalStorage.</p>
+          <a class="btn" href="demos/auth/index.html">View project</a>
+        </article>
+      </div>
+    </main>
+    <footer>© 2026 Herin Patel</footer>
+    <button id="top-btn" aria-label="Scroll to top">↑</button>
+    <script src="script.js">
+    </script>
+  </body>
+</html>
