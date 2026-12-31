@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  background: #e7eef3;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 340px;
+  padding: 16px;
+  background: #17324d;
+  border-radius: 14px;
+}
+
+.display {
+  display: block;
+  min-height: 80px;
+  margin-bottom: 14px;
+  padding: 20px 14px;
+  background: #fff;
+  color: #17324d;
+  border-radius: 8px;
+  font-size: 2rem;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 18px 0;
+  font: inherit;
+  font-size: 1.3rem;
+  color: #17324d;
+  background: #e7eef3;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover { filter: brightness(0.9); }
+button:focus-visible { outline: 3px solid #ffc857; }
+
+.wide { grid-column: span 2; }
+.operator { background: #7cbcec; }
+.clear { background: #f4a6a0; }
+.equal { background: #ffc857; }
