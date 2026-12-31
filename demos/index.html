@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login &amp; Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <p id="message" role="status"></p>
+
+    <form id="login-form" novalidate>
+      <h1>Login</h1>
+      <label>Email<input type="email" id="login-email" autocomplete="email"></label>
+      <label>Password<input type="password" id="login-password" autocomplete="current-password"></label>
+      <label class="show"><input type="checkbox" class="toggle"> Show password</label>
+      <button type="submit">Login</button>
+      <p>No account? <button type="button" class="link" data-show="signup-form">Sign up</button></p>
+    </form>
+
+    <form id="signup-form" novalidate hidden>
+      <h1>Sign up</h1>
+      <label>Name<input type="text" id="name" autocomplete="name"></label>
+      <label>Email<input type="email" id="email" autocomplete="email"></label>
+      <label>Password<input type="password" id="password" autocomplete="new-password"></label>
+      <label>Confirm password<input type="password" id="confirm" autocomplete="new-password"></label>
+      <label class="show"><input type="checkbox" class="toggle"> Show password</label>
+      <button type="submit">Create account</button>
+      <p>Have an account? <button type="button" class="link" data-show="login-form">Login</button></p>
+    </form>
+
+    <section id="welcome" hidden>
+      <h1 id="welcome-text"></h1>
+      <p>You are logged in.</p>
+      <button type="button" id="logout">Logout</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
